@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+}
+
+#left{
+
+
+    flex:150px 00;
+}
+
+#center, #right{
+    flex:1
+}
