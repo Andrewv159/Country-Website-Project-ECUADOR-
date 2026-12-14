@@ -1,5 +1,7 @@
 .container{
     display: flex;
+    justify-content: space-around;
+    padding: 10px;
 }
 
 #left{
@@ -26,16 +28,12 @@ nav{
 
 }
 
-.card-container{
-    display: flex;
-    justify-content: space-around;
-    padding: 10px;
-}
 
 .card{
 
-    display: flex;
+    display: flex; 
     justify-content: space-around;
     padding: 10px;
+
 }
 
