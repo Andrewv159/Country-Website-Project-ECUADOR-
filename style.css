@@ -32,10 +32,10 @@ nav{
     padding: 10px;
 }
 
-.card{
+.card img{
 
     display: flex;
-    padding: 10px;
     justify-content: space-around;
+    padding: 10px;
 }
 
