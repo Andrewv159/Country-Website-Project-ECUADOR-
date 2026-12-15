@@ -1,8 +1,4 @@
-.container{
-    display: flex;
-    justify-content: space-around;
-    padding: 10px;
-}
+
 
 #left{
 
@@ -37,3 +33,15 @@ nav{
 
 }
 
+.card img{
+    padding: 15px;
+    width: 100%;
+    height: auto;
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
